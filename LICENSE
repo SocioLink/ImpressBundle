@@ -1,21 +1,23 @@
-MIT License
+Copyright (c) 2026, SocioLINK SAS. Tous droits réservés.
+Auteur : Xavier KONGOLO <xsompwe@gmail.com>
 
-Copyright (c) 2026 SocioLink
+L'utilisation de ce logiciel est autorisée gratuitement.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Sont interdits, sans l'accord écrit préalable du titulaire des droits :
+- la copie, sauf celle nécessaire à l'installation, à l'exécution et à la
+  sauvegarde du logiciel ;
+- la modification ;
+- la redistribution, sous quelque forme que ce soit ;
+- la vente, la location et la sous-licence.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+La mention du titulaire des droits et celle de l'auteur doivent être
+conservées dans le logiciel.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Ce dépôt est public uniquement pour permettre l'installation du logiciel par
+Composer. Cette publication n'accorde aucun autre droit que ceux écrits
+ci-dessus.
+
+LE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE
+OU IMPLICITE. LE TITULAIRE DES DROITS ET L'AUTEUR NE POURRONT ÊTRE TENUS
+RESPONSABLES D'AUCUN DOMMAGE LIÉ AU LOGICIEL OU À SON UTILISATION, DANS LES
+LIMITES PERMISES PAR LA LOI.
