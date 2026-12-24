@@ -1,0 +1,3 @@
+{# Gabarit de test : hérite du squelette du bundle #}
+{% extends '@SocioLinkImpress/layout.html.twig' %}
+{% block body %}{% if qr %}<img src="{{ qr }}" alt="" style="width: 20mm">{% endif %}{% for line in data.lines %}<p>{{ line }}</p>{% endfor %}<p>Fin</p>{% endblock %}

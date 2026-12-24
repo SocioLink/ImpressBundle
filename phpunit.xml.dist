@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ * Copyright (c) 2026, SocioLINK SAS.
+ * All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, distribution, modification, publication,
+ * or use of this source code, in whole or in part, is strictly prohibited
+ * without the prior written authorization of the copyright owner.
+ *
+ * Author: Xavier KONGOLO <xsompwe@gmail.com>
+ * Creation Date: 24/12/2026 04:50
+ *
+ * Description: Configuration PHPUnit du bundle : suite unique (tests/Unit et tests/Functional), amorçage par Composer.
+-->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/13.0/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true">
+    <testsuites>
+        <testsuite name="SocioLink Impress Bundle">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>src</directory>
+        </include>
+    </source>
+</phpunit>

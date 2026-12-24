@@ -1,0 +1,62 @@
+{
+  "name": "sociolink/impress-bundle",
+  "description": "Impression PDF commune : gabarits Twig rendus par WeasyPrint, formats de papier et rouleaux ajustés, numéro d'exemplaire sous verrou, mention DUPLICATA, empreintes, code QR et montant en lettres.",
+  "type": "symfony-bundle",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Xavier KONGOLO",
+      "email": "xsompwe@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.5",
+    "ext-bcmath": "*",
+    "ext-fileinfo": "*",
+    "ext-intl": "*",
+    "ext-zlib": "*",
+    "doctrine/dbal": "^4.0",
+    "endroid/qr-code": "^6.3",
+    "pontedilana/weasyprint-bundle": "^3.1",
+    "psr/log": "^3.0",
+    "symfony/config": "^8.0",
+    "symfony/dependency-injection": "^8.0",
+    "symfony/http-client": "^8.0",
+    "symfony/http-kernel": "^8.0",
+    "symfony/intl": "^8.0",
+    "symfony/string": "^8.0",
+    "symfony/twig-bundle": "^8.0",
+    "symfony/uid": "^8.0"
+  },
+  "require-dev": {
+    "doctrine/doctrine-bundle": "^3.0",
+    "phpstan/phpstan": "^2.1.30",
+    "phpunit/phpunit": "^13.5",
+    "symfony/framework-bundle": "^8.0"
+  },
+  "scripts": {
+    "test": "phpunit",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "check": ["@analyse", "@test"]
+  },
+  "autoload": {
+    "psr-4": {
+      "SocioLink\\ImpressBundle\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "SocioLink\\ImpressBundle\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.x-dev"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

@@ -1,0 +1,40 @@
+{#
+ * Copyright (c) 2026, SocioLINK SAS.
+ * All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, distribution, modification, publication,
+ * or use of this source code, in whole or in part, is strictly prohibited
+ * without the prior written authorization of the copyright owner.
+ *
+ * Author: Xavier KONGOLO <xsompwe@gmail.com>
+ * Creation Date: 15/12/2026 06:40
+ *
+ * Description: Squelette HTML commun des documents imprimés par le bundle : police du système (DejaVu, accents), @page à la taille du format, mention DUPLICATA dès le deuxième exemplaire. Les gabarits de document des applications en héritent.
+ #}
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<head>
+	<meta charset="UTF-8">
+	<title>{{ title }} - {{ reference }}</title>
+	<style>
+		@page { size: {{ pageSize }}; margin: {{ pageMargin }}; }
+		* { box-sizing: border-box; }
+		html { font-family: 'DejaVu Sans', sans-serif; color: #000; }
+		body { margin: 0; font-size: 9pt; line-height: 1.3; }
+		.impress-duplicate { border: 0.4mm solid #000; text-align: center; font-weight: bold; letter-spacing: 0.5mm; padding: 0.8mm 1mm; margin-bottom: 1.5mm; }
+		/* Filigrane : seulement sur une feuille (un papier thermique ne rend pas le gris) */
+		.impress-watermark { position: fixed; top: 38%; left: 0; width: 100%; text-align: center; font-size: 64pt; font-weight: bold; color: rgba(0, 0, 0, 0.10); transform: rotate(-28deg); }
+		{% block styles %}{% endblock %}
+	</style>
+</head>
+<body class="fmt-{{ format.reference|lower }}{% if format.roll %} impress-roll{% endif %}">
+	{% if duplicate %}
+		{% block duplicate_mark %}
+			<div class="impress-duplicate">DUPLICATA</div>
+			{% if not format.roll %}<div class="impress-watermark">DUPLICATA</div>{% endif %}
+		{% endblock %}
+	{% endif %}
+	{% block body %}{% endblock %}
+</body>
+</html>

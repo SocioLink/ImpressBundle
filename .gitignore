@@ -50,3 +50,8 @@
 
 # Embedded web-server pid file
 /.web-server-pid
+
+# Bundle : ni verrou de dépendances, ni cache d'outils
+/composer.lock
+/.phpunit.cache/
+/.phpunit.result.cache
